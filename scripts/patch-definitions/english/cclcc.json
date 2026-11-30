@@ -29,6 +29,7 @@
             "movie.mlp",
             "script.cls",
             "system.mlp",
+            "sysse.cls",
 
             "subtitles/movie_ed03_karaonly.ass",
             "subtitles/movie_op_lq_v3_karaonly.ass",
@@ -191,6 +192,22 @@
             "system/png/YNTRG_BG3.png",
             "system/png/YNTRG_CHIP.png",
             "system/png/GUIDE_SPRITES.png"
+        ],
+
+        "sysse": [
+            "sysse/sse000start.ogg",
+            "sysse/sse001curmov.ogg",
+            "sysse/sse002sel.ogg",
+            "sysse/sse003cancel.ogg",
+            "sysse/sse004error.ogg",
+            "sysse/sse005winopen.ogg",
+            "sysse/sse006winclose.ogg",
+            "sysse/sse007map_on1.ogg",
+            "sysse/sse008map_on2.ogg",
+            "sysse/sse009map_off.ogg",
+            "sysse/sse010mousou_posi.ogg",
+            "sysse/sse011mousou_nega.ogg",
+            "sysse/sse012mousou_neutral.ogg"
         ]
     }
 }
