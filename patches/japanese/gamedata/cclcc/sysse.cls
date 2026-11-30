@@ -1,0 +1,13 @@
+sse000start.ogg
+sse001curmov.ogg
+sse002sel.ogg
+sse003cancel.ogg
+sse004error.ogg
+sse005winopen.ogg
+sse006winclose.ogg
+sse007map_on1.ogg
+sse008map_on2.ogg
+sse009map_off.ogg
+sse010mousou_posi.ogg
+sse011mousou_nega.ogg
+sse012mousou_neutral.ogg
