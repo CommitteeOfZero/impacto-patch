@@ -19,7 +19,8 @@
 
         "files": [
             "script/_startup_ps4.scx",
-            "script/CLAA03.scx"
+            "script/CLAA03.scx",
+            "script/macrosys2.scx"
         ]
     },
 
@@ -72,9 +73,7 @@
         ],
 
         "movie": [
-            "movie/movie_ed01.webm",
-            "movie/movie_ed02.webm",
-            "movie/movie_ed03.webm",
+            "movie/movie_ed_credits.webm",
             "movie/movie_op_swi.webm"
         ],
 
