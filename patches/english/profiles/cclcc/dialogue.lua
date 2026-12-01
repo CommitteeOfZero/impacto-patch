@@ -20,6 +20,12 @@ root.Dialogue.TextModesInfo[7].TextGlyphSize = { X = 38, Y = 38 };
 root.Dialogue.TextModesInfo[7].LineSpacing = (1 + 5 + 1) * 1.5 - 3;
 root.Dialogue.TextModesInfo[7].AlwaysAddRubySpacing = false;
 
+-- SysMes box
+if root.Dialogue.TextModesInfo[8] == nil then root.Dialogue.TextModesInfo[8] = {}; end
+root.Dialogue.TextModesInfo[8].TextGlyphSize = { X = 38, Y = 38 };
+root.Dialogue.TextModesInfo[8].LineSpacing = (1 + 5 + 1) * 1.5 - 3;
+root.Dialogue.TextModesInfo[8].AlwaysAddRubySpacing = false;
+
 -- Backlog entry
 if root.Dialogue.TextModesInfo[9] == nil then root.Dialogue.TextModesInfo[9] = {}; end
 root.Dialogue.TextModesInfo[9].NameGlyphSize = { X = 38, Y = 38 };
