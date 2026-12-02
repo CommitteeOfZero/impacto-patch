@@ -190,7 +190,7 @@ def build_script(script_info: Dict, config: Dict, clean: bool) -> Path:
     return coalesc3_path / f"../out/{game}/{platform}_{language}/"
 
 
-g_written_dirs: dict[str, set[str]] = dict()
+g_written_dirs: dict[zipfile.ZipFile, set[str]] = dict()
 def copy_file(source_file: Path, inner_path: Path, archive_file: zipfile.ZipFile) -> None:
     if not source_file.exists():
         g_logger.warning(f"File \"{source_file}\" not found")
@@ -199,7 +199,7 @@ def copy_file(source_file: Path, inner_path: Path, archive_file: zipfile.ZipFile
     g_logger.info(f"Adding \"{source_file}\" to archive at \"{inner_path}\"")
 
     inner_path = Path(Path(inner_path).as_posix())
-    
+
     path_parts = inner_path.parts
 
     for end in range(1, len(path_parts)):
@@ -218,16 +218,16 @@ def copy_directory(source_directory: Path, inner_path: Path, archive_file: zipfi
 
     if source_directory.is_file():
         copy_file(
-            source_file=source_directory, 
-            inner_path=inner_path, 
+            source_file=source_directory,
+            inner_path=inner_path,
             archive_file=archive_file
         )
         return
 
     for filename in os.listdir(source_directory):
         copy_directory(
-            source_directory=source_directory / filename, 
-            inner_path=inner_path / filename, 
+            source_directory=source_directory / filename,
+            inner_path=inner_path / filename,
             archive_file=archive_file
         )
 
@@ -246,8 +246,8 @@ def copy_assets(source_root: Path, archive_file: zipfile.ZipFile, patch_assets_i
 def copy_profiles(profiles_root: Path, archive_file: zipfile.ZipFile, patch_profiles: list[str], patch: str, game: str) -> None:
     for profile in patch_profiles:
         copy_file(
-            source_file=profiles_root / profile, 
-            inner_path=Path(patch) / "profiles" / game / profile, 
+            source_file=profiles_root / profile,
+            inner_path=Path(patch) / "profiles" / game / profile,
             archive_file=archive_file,
         )
 
@@ -270,7 +270,7 @@ def package_patch(patch: PatchDefinition, args: argparse.Namespace, config: Dict
             script_directory = build_script(patch.info["script"], config, args.clean_script)
             for script_path in patch.info["script"]["files"]:
                 copy_directory(
-                    source_directory=script_directory / script_path, 
+                    source_directory=script_directory / script_path,
                     inner_path=Path(patch.patch) / Path("gamedata") / patch.game / script_path,
                     archive_file=archive_file,
                 )
@@ -279,8 +279,8 @@ def package_patch(patch: PatchDefinition, args: argparse.Namespace, config: Dict
         copy_assets(
             game=patch.game,
             patch=patch.patch,
-            source_root=asset_path_root, 
-            archive_file=archive_file, 
+            source_root=asset_path_root,
+            archive_file=archive_file,
             patch_assets_info=patch.info["gamedata"],
         )
 
@@ -288,9 +288,9 @@ def package_patch(patch: PatchDefinition, args: argparse.Namespace, config: Dict
         copy_profiles(
             game=patch.game,
             patch=patch.patch,
-            profiles_root=get_patch_root(patch.patch) / "profiles" / patch.game, 
-            archive_file=archive_file, 
-            patch_profiles=patch.info["profiles"], 
+            profiles_root=get_patch_root(patch.patch) / "profiles" / patch.game,
+            archive_file=archive_file,
+            patch_profiles=patch.info["profiles"],
         )
 
         if "." in patch.info["gamedata"].keys():
@@ -298,7 +298,7 @@ def package_patch(patch: PatchDefinition, args: argparse.Namespace, config: Dict
             gamedata_path = get_patch_root(patch.patch) / "gamedata" / patch.game
             for file in patch.info["gamedata"]["."]:
                 copy_file(
-                    source_file=gamedata_path / file,  
+                    source_file=gamedata_path / file,
                     inner_path=Path(patch.patch) / "gamedata"/ patch.game / file,
                     archive_file=archive_file,
                 )
