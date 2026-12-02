@@ -163,7 +163,7 @@ Comment: 0,0:01:42.59,0:01:44.04,Kanji *,,0,0,0,karaoke,{\k8}エ{\k9}ヴ{\k19}�
 Comment: 0,0:01:44.04,0:01:45.37,Kanji *,,0,0,0,karaoke,{\k18}大{\k36}切{\k10}な{\k13}キ{\k18}ミ{\k16}は{\k14}ダー{\k8}リン
 Comment: 0,0:00:03.06,0:00:06.07,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, rainy days will surely clear up for you!
 Comment: 0,0:00:06.07,0:00:08.97,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, “I love you” is the magic I cast upon you!
-Comment: 0,0:00:08.97,0:00:11.84,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, que serán me de, check it out baby!
+Comment: 0,0:00:08.97,0:00:11.84,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, que serán me de, check it out, baby!
 Comment: 0,0:00:11.84,0:00:14.77,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, you’re my precious darling!
 Comment: 0,0:00:14.77,0:00:20.18,translation **,,0,0,0,karaoke,{\k1}Yeaaah! Don’t you let go of my hand—let's become one!
 Comment: 0,0:00:20.62,0:00:26.05,translation A,,0,0,0,karaoke,{\k1}Aaaah! I'll take you to a totally  unpredictable tomorrow!
@@ -193,7 +193,7 @@ Comment: 0,0:01:27.36,0:01:33.78,translation ***,,0,0,0,karaoke,{\k1}Love and ha
 Comment: 0,0:01:29.56,0:01:30.11,translation B,,0,0,0,karaoke,{\k1}Chu love
 Comment: 0,0:01:33.78,0:01:36.73,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, rainy days will surely clear up for you!
 Comment: 0,0:01:36.73,0:01:39.65,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, “I love you” is the magic I cast upon you!
-Comment: 0,0:01:39.65,0:01:42.59,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, que serán me de, check it out baby!
+Comment: 0,0:01:39.65,0:01:42.59,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, que serán me de, check it out, baby!
 Comment: 0,0:01:42.59,0:01:45.37,translation *,,0,0,0,karaoke,{\k1}Everybody, it’s a first-rate heaven, you’re my precious darling!
 Dialogue: 0,0:01:45.52,0:01:48.52,romaji A,,0,0,0,,
 Dialogue: 0,0:00:03.06,0:00:06.07,romaji *,,0,0,0,fx,{\fad(0,0)\c&HE8EFFF&\3c&H2B47A2&\shad0\pos(35,65)\blur3\fscy93}E
