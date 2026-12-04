@@ -3,6 +3,7 @@ import glob
 import json
 import logging
 import os
+import shutil
 import subprocess
 import zipfile
 
@@ -59,6 +60,14 @@ class ArgumentParser:
             help = "Perform a clean script build",
             action = "store_true",
             default = False
+        )
+
+        self._parser.add_argument(
+            "--install", "-i",
+            help = "Install the built patches at the given location",
+            type = str,
+            nargs = '?',
+            default = ""
         )
 
         self._parser.add_argument(
@@ -252,7 +261,28 @@ def copy_profiles(profiles_root: Path, archive_file: zipfile.ZipFile, patch_prof
         )
 
 
-def package_patch(patch: PatchDefinition, args: argparse.Namespace, config: Dict) -> None:
+def get_install_path(args: argparse.Namespace, config: Dict) -> Path | None:
+    # If args.install == "", then --install was not passed;
+    # if args.install is None, then --install was passed but no argument was given;
+    # else --install was passed and an override path was given
+
+    if args.install == "":
+        return None
+
+    install_path = (
+        Path(config["paths"]["install-directory"])
+        if args.install is None
+        else Path(args.install)
+    )
+
+    if not install_path.is_dir():
+        g_logger.error(f"Install path \"{install_path}\" is not a valid path to a directory")
+        return None
+
+    return install_path
+
+
+def package_patch(patch: PatchDefinition, args: argparse.Namespace, config: Dict) -> Path:
     print(f"Packaging patch {patch.patch}/{patch.game}...")
     asset_path_root = Path(config["paths"]["patch-assets"][patch.patch][patch.game])
     if not asset_path_root.exists():
@@ -303,6 +333,27 @@ def package_patch(patch: PatchDefinition, args: argparse.Namespace, config: Dict
                     archive_file=archive_file,
                 )
 
+    return archive_path
+
+
+def extract_archive(archive_path: Path, extract_dir: Path, patch: PatchDefinition) -> None:
+    print(f"Extracting patch {patch.patch}/{patch.game} to \"{extract_dir}\"...")
+
+    gamedata_dir = extract_dir / patch.patch / "gamedata" / patch.game
+    profiles_dir = extract_dir / patch.patch / "profiles" / patch.game
+
+    for path in [gamedata_dir, profiles_dir]:
+        if not path.exists(): continue
+        g_logger.info(f"Removing \"{path}\"")
+
+        if path.is_dir():
+            shutil.rmtree(path)
+        elif path.is_file():
+            os.remove(path)
+
+    with zipfile.ZipFile(archive_path, 'r') as archive_file:
+        archive_file.extractall(extract_dir)
+
 
 def main() -> None:
     setup_logger()
@@ -313,12 +364,23 @@ def main() -> None:
     config = load_config()
     patch_definitions = parse_patch_selection(args)
 
+    install_path = get_install_path(args, config)
+
     for patch in patch_definitions:
+        archive_path: Path
         try:
-            package_patch(patch, args, config)
-            print()
+            archive_path = package_patch(patch, args, config)
         except Exception as e:
             g_logger.error(f"Failed to package patch {patch.patch}/{patch.game}: {e}")
+            continue
+
+        if install_path is not None:
+            try:
+                extract_archive(archive_path, install_path, patch)
+            except Exception as e:
+                g_logger.error(f"Failed to install patch {patch.patch}/{patch.game}: {e}")
+
+        print()
 
     print("Done!")
 

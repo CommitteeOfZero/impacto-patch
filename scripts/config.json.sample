@@ -12,6 +12,8 @@
             }
         },
 
+        "install-directory": "/PATH/TO/PATCH/INSTALL/DIRECTORY/",
+
         "tools": {
             "python": "PYTHON_EXECUTABLE_NAME",
             "coalesc3": "/PATH/TO/COALESC3/build.py"
