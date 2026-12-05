@@ -311,10 +311,6 @@ root.SaveData.EquivalentLines = {
         {ScriptId = scriptIds.YU04B, LineId = 190},
     },
     {
-        {ScriptId = scriptIds.YU04A, StartLineId = 196, EndLineId = 197},
-        {ScriptId = scriptIds.YU04B, StartLineId = 193, EndLineId = 194},
-    },
-    {
         {ScriptId = scriptIds.YU04A, StartLineId = 199, EndLineId = 202},
         {ScriptId = scriptIds.YU04B, StartLineId = 196, EndLineId = 199},
     },
