@@ -1,7 +1,7 @@
 root.Subtitle = {
   SubtitleMappings = {
     movie = {
-      ["movie_op.mp4"] = {
+      ["movie_op.webm"] = {
         {
           Type = SubtitleType.Ass, 
           Config = SubtitleConfigType.Karaoke,
