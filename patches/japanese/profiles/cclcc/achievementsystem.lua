@@ -32,9 +32,7 @@ end
 
 table.insert(achievements, table.remove(achievements, 1));
 
-root.AchievementData = {
-    Type = AchievementDataType.Common,
-    AchievementSystem = root.BasePaths.RootSavesDir .. "/cclcc/jpn/ACHIEVEMENT.DAT",
-    Achievements = achievements,
-    LockedIconPath = iconDir .. "/TROPLOCK.PNG",
-};
+root.AchievementData.Type = AchievementDataType.CCLCC;
+root.AchievementData.AchievementSystem = root.BasePaths.RootSavesDir .. "/cclcc/jpn/ACHIEVEMENT.DAT";
+root.AchievementData.Achievements = achievements;
+root.AchievementData.LockedIconPath = iconDir .. "/TROPLOCK.PNG";
