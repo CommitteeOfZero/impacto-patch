@@ -11,7 +11,7 @@ local achievements = {
     { Name = "I Wanted Us to Match, Maybe", Description = "Reached Kazuki Hana’s ending.", Hidden = true, Rarity = AchievementRarity.Silver },
     { Name = "The Mille-Feuille Duo", Description = "Reached Yui & Yuto’s ending.", Hidden = true, Rarity = AchievementRarity.Silver },
     { Name = "About Love or Romance", Description = "Reached Onoe Serika’s ending.", Hidden = true, Rarity = AchievementRarity.Gold },
-    { Name = "Onoe Serika’s Dream", Description = "Reached the epilogue.", Hidden = true, Rarity = AchievementRarity.Gold },
+    { Name = "Onoe Serika’s Dream", Description = "Finished the epilogue.", Hidden = true, Rarity = AchievementRarity.Gold },
     { Name = "My First Delusion Trigger", Description = "Put your fears aside and dove into a Delusion Trigger.", Hidden = false, Rarity = AchievementRarity.Bronze },
     { Name = "A Positive Person (Round 4)", Description = "Witnessed every positive delusion.", Hidden = false, Rarity = AchievementRarity.Silver },
     { Name = "A Negative Person (Round 4)", Description = "Witnessed every negative delusion.", Hidden = false, Rarity = AchievementRarity.Silver },
