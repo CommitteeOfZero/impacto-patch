@@ -6,10 +6,10 @@ local achievements = {
     { Name = "Your Type Is: Quiet Underclassmen", Description = "Discovered Kazuki Hana’s Route.", Hidden = false, Rarity = AchievementRarity.Bronze },
     { Name = "Your Type Is: Little Sister-Like Underclassmen", Description = "Discovered Yui & Yuto’s Route.", Hidden = false, Rarity = AchievementRarity.Bronze },
     { Name = "Your Type Is: Younger Childhood Friends", Description = "Discovered Onoe Serika’s Route.", Hidden = false, Rarity = AchievementRarity.Bronze },
-    { Name = "As I Am", Description = "Reached Kurusu Nono’s ending.", Hidden = true, Rarity = AchievementRarity.Silver },
-    { Name = "I’m Never Gonna Let You Go", Description = "Reached Arimura Hinae’s ending.", Hidden = true, Rarity = AchievementRarity.Silver },
+    { Name = "As I Am", Description = "Reached Kurusu Nono’s endings.", Hidden = true, Rarity = AchievementRarity.Silver },
+    { Name = "I’m Never Gonna Let You Go", Description = "Reached Arimura Hinae’s endings.", Hidden = true, Rarity = AchievementRarity.Silver },
     { Name = "I Wanted Us to Match, Maybe", Description = "Reached Kazuki Hana’s ending.", Hidden = true, Rarity = AchievementRarity.Silver },
-    { Name = "The Mille-Feuille Duo", Description = "Reached Yui & Yuto’s ending.", Hidden = true, Rarity = AchievementRarity.Silver },
+    { Name = "The Mille-Feuille Duo", Description = "Reached Yui & Yuto’s endings.", Hidden = true, Rarity = AchievementRarity.Silver },
     { Name = "About Love or Romance", Description = "Reached Onoe Serika’s ending.", Hidden = true, Rarity = AchievementRarity.Gold },
     { Name = "Onoe Serika’s Dream", Description = "Finished the epilogue.", Hidden = true, Rarity = AchievementRarity.Gold },
     { Name = "My First Delusion Trigger", Description = "Put your fears aside and dove into a Delusion Trigger.", Hidden = false, Rarity = AchievementRarity.Bronze },
@@ -32,9 +32,7 @@ end
 
 table.insert(achievements, table.remove(achievements, 1));
 
-root.AchievementData = {
-    Type = AchievementDataType.Common,
-    AchievementSystem = root.BasePaths.RootSavesDir .. "/cclcc/eng/ACHIEVEMENT.DAT",
-    Achievements = achievements,
-    LockedIconPath = iconDir .. "/TROPLOCK.PNG",
-};
+root.AchievementData.Type = AchievementDataType.CCLCC;
+root.AchievementData.AchievementSystem = root.BasePaths.RootSavesDir .. "/cclcc/eng/ACHIEVEMENT.DAT";
+root.AchievementData.Achievements = achievements;
+root.AchievementData.LockedIconPath = iconDir .. "/TROPLOCK.PNG";

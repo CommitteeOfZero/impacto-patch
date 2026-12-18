@@ -57,9 +57,7 @@ for i, achievement in ipairs(achievements) do
     achievement.IconPath = string.format(iconDir .. "/TROP%03d.PNG", i - 1);
 end
 
-root.AchievementData = {
-    Type = AchievementDataType.Common,
-    AchievementSystem = root.BasePaths.RootSavesDir .. "/chlcc/jpn/ACHIEVEMENT.DAT",
-    Achievements = achievements,
-    LockedIconPath = iconDir .. "/TROPLOCK.PNG",
-};
+root.AchievementData.Type = AchievementDataType.CHLCC;
+root.AchievementData.AchievementSystem = root.BasePaths.RootSavesDir .. "/chlcc/jpn/ACHIEVEMENT.DAT";
+root.AchievementData.Achievements = achievements;
+root.AchievementData.LockedIconPath = iconDir .. "/TROPLOCK.PNG";
