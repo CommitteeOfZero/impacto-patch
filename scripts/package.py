@@ -291,7 +291,7 @@ def package_patch(patch: PatchDefinition, args: argparse.Namespace, config: Dict
     output_dir = Path(f"{args.output}")
     os.makedirs(output_dir, exist_ok = True)
 
-    archive_path = output_dir / f"{patch.game}-{patch.patch}.zip"
+    archive_path = output_dir / f"{patch.game}-{patch.info['script']['platform']}-{patch.patch}.zip"
     if archive_path.exists():
         os.remove(archive_path)
     with zipfile.ZipFile(archive_path, 'x') as archive_file:
