@@ -75,8 +75,8 @@ root.ExtraMenus.LibraryMenu.AlbumMenuCGViewerGuideSprite = {
         { Key = "Directional",        X = 66, Y = 8.5 },
         { Key = root.PADinput.PAD1A,  X = 283, Y = 8.5 },
         { Key = root.PADinput.PAD1X,  X = 535, Y = 8.5 },
-        { Key = root.PADinput.PAD1L2, X = 901, Y = 8.5 },
-        { Key = root.PADinput.PAD1R2, X = 929, Y = 8.5 },
+        { Key = "LeftTrigger", X = 901, Y = 8.5 },
+        { Key = "RightTrigger", X = 929, Y = 8.5 },
         { Key = root.PADinput.PAD1B,  X = 1183, Y = 8.5 },
     }
 };
