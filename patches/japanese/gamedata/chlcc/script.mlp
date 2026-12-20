@@ -1,2 +1,5 @@
 script/_Startup.scx, 0
+script/CHLCC_AA01.scx, 5
 script/CHLCC_AA10.scx, 14
+script/CHLCC_AY08.scx, 32
+script/macrosys2.scx, 88
