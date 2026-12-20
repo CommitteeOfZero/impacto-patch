@@ -8,7 +8,7 @@ root.ExtraMenus.MovieMenu.SelectedMovieExtraAnimation = "SelectedMovieExtraAnimD
 
 root.Sprites["MovieBoxExtra"] = {
     Sheet = "Movie",
-    Bounds = { X = 1091, Y = 1, Width = 198, Height = 122 },
+    Bounds = { X = 1091, Y = 0, Width = 198, Height = 122 },
 };
 
 root.Sprites["MovieThumbnailExtraOp"] = {
@@ -30,7 +30,7 @@ MakeAnimation({
     Name = "SelectedMovieExtraAnimDef",
     Sheet = "Movie",
     FirstFrameX = 1091,
-    FirstFrameY = 125,
+    FirstFrameY = 124,
     FrameWidth = 198,
     ColWidth = 198,
     FrameHeight = 124,
