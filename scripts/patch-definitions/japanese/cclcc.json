@@ -2,6 +2,7 @@
     "profiles": [
         "achievementsystem.lua",
         "buttonprompt.lua",
+        "discord.lua",
         "game.lua",
         "patch.lua",
         "sprites.lua",

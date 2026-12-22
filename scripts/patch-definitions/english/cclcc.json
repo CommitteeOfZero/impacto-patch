@@ -4,6 +4,7 @@
         "buttonprompt.lua",
         "charset.lua",
         "dialogue.lua",
+        "discord.lua",
         "game.lua",
         "patch.lua",
         "savedata.lua",

@@ -1,6 +1,7 @@
 include(root.BasePaths.RootPatchesDir .. "/english/profiles/cclcc/sprites.lua");
 include(root.BasePaths.RootPatchesDir .. "/english/profiles/cclcc/subtitle.lua");
 include(root.BasePaths.RootPatchesDir .. '/english/profiles/cclcc/achievementsystem.lua');
+include(root.BasePaths.RootPatchesDir .. '/english/profiles/cclcc/discord.lua');
 include(root.BasePaths.RootPatchesDir .. "/english/profiles/cclcc/vfs.lua");
 include(root.BasePaths.RootPatchesDir .. "/english/profiles/cclcc/hud/helpmenu.lua");
 include(root.BasePaths.RootPatchesDir .. "/english/profiles/cclcc/hud/extramenus.lua");
