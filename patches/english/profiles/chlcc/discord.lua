@@ -74,8 +74,7 @@ for _, scene in ipairs(scenes) do
     end
 end
 
-root.Discord = {
-    MenuText = "In the menus",
-    GameText = "In game",
-    SceneNames = sceneNames,
-};
+root.Discord = root.Discord or {};
+root.Discord.MenuText = "In the menus";
+root.Discord.GameText = "In game";
+root.Discord.SceneNames = sceneNames;
