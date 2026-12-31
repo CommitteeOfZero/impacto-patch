@@ -41,12 +41,12 @@ local scenes = {
     },
     { Name = "Yui & Yuto Route: I Wanna Be a Normal Girl Again!", Scripts = { "CLYU21" } },
     { Name = "Yui & Yuto Route: I Love You", Scripts = { "CLYU22" } },
-    { Name = "Intermission: The Mysterious Stickers", Scripts = { "CLZZ01" } },
-    { Name = "Intermission: Miyashiro Takuru’s Wish", Scripts = { "CLZZ02" } },
-    { Name = "Intermission: An Altered World", Scripts = { "CLZZ03" } },
-    { Name = "Intermission: Her Choice", Scripts = { "CLZZ04" } },
-    { Name = "Intermission: DI-sword", Scripts = { "CLZZ05" } },
-    { Name = "Epilogue: Onoe Serika’s Dream", Scripts = { "CLZZ06" } },
+    { Name = "Intermission 1", Scripts = { "CLZZ01" } },
+    { Name = "Intermission 2", Scripts = { "CLZZ02" } },
+    { Name = "Intermission 3", Scripts = { "CLZZ03" } },
+    { Name = "Intermission 4", Scripts = { "CLZZ04" } },
+    { Name = "Intermission 5", Scripts = { "CLZZ05" } },
+    { Name = "Epilogue", Scripts = { "CLZZ06" } },
 };
 
 local sceneNames = {};

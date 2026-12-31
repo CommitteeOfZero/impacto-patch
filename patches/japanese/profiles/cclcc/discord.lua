@@ -17,7 +17,7 @@ local scenes = {
             "CLKA07", "CLKA08", "CLKA09", "CLKA10", "CLKA11",
         },
     },
-    { Name = "香月華編「お揃い、かも」", Scripts = { "CLKA12" } },
+    { Name = "香月華編「……お揃い、かも」", Scripts = { "CLKA12" } },
     {
         Name = "来栖乃々編「校内恋愛禁止令」",
         Scripts = {
@@ -41,12 +41,12 @@ local scenes = {
     },
     { Name = "結衣＆結人編「普通の女の子にもどります！」", Scripts = { "CLYU21" } },
     { Name = "結衣＆結人編「大好きだよ」", Scripts = { "CLYU22" } },
-    { Name = "インターミッション「謎のシール」", Scripts = { "CLZZ01" } },
-    { Name = "インターミッション「宮代拓留の望んだもの」", Scripts = { "CLZZ02" } },
-    { Name = "インターミッション「改変された世界」", Scripts = { "CLZZ03" } },
-    { Name = "インターミッション「決断」", Scripts = { "CLZZ04" } },
-    { Name = "インターミッション「ディソード」", Scripts = { "CLZZ05" } },
-    { Name = "エピローグ「尾上世莉架の夢」", Scripts = { "CLZZ06" } },
+    { Name = "インターミッション０１", Scripts = { "CLZZ01" } },
+    { Name = "インターミッション０２", Scripts = { "CLZZ02" } },
+    { Name = "インターミッション０３", Scripts = { "CLZZ03" } },
+    { Name = "インターミッション０４", Scripts = { "CLZZ04" } },
+    { Name = "インターミッション０５", Scripts = { "CLZZ05" } },
+    { Name = "エピローグ", Scripts = { "CLZZ06" } },
 };
 
 local sceneNames = {};
